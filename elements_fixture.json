@@ -1,0 +1,24 @@
+[
+{
+    "model": "business_elements.businesselement",
+    "pk": 1,
+    "fields": {
+        "name": "Ключевые партнёры",
+        "owner": 2,
+        "description": "Это поставщики, дистрибьюторы, технологические партнёры или аутсорсинговые компании",
+        "is_active": true,
+        "created_at": "2025-12-03T14:58:17.169Z"
+    }
+},
+{
+    "model": "business_elements.businesselement",
+    "pk": 2,
+    "fields": {
+        "name": "Отношения с клиентами",
+        "owner": 3,
+        "description": "Это  Это персональное обслуживание, самообслуживание, автоматизированные системы.",
+        "is_active": true,
+        "created_at": "2025-12-04T14:04:50.934Z"
+    }
+}
+]
