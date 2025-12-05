@@ -1,0 +1,50 @@
+[
+{
+    "model": "users.role",
+    "pk": 1,
+    "fields": {
+        "name": "admin",
+        "description": "Получение и изменение правил доступа",
+        "permissions": {},
+        "is_active": true,
+        "created_at": "2025-12-03T15:17:49.705Z",
+        "updated_at": "2025-12-03T15:17:49.705Z"
+    }
+},
+{
+    "model": "users.role",
+    "pk": 2,
+    "fields": {
+        "name": "manager",
+        "description": "Возможность чтения, изменения всех записей",
+        "permissions": {},
+        "is_active": true,
+        "created_at": "2025-12-04T13:44:07.149Z",
+        "updated_at": "2025-12-04T13:44:07.149Z"
+    }
+},
+{
+    "model": "users.role",
+    "pk": 3,
+    "fields": {
+        "name": "user",
+        "description": "Возможность создания, изменения, чтения, удаления своей записи",
+        "permissions": {},
+        "is_active": true,
+        "created_at": "2025-12-04T13:45:12.614Z",
+        "updated_at": "2025-12-04T13:45:12.614Z"
+    }
+},
+{
+    "model": "users.role",
+    "pk": 4,
+    "fields": {
+        "name": "guest",
+        "description": "Чтение записи",
+        "permissions": {},
+        "is_active": true,
+        "created_at": "2025-12-04T13:53:22.653Z",
+        "updated_at": "2025-12-04T13:53:22.653Z"
+    }
+}
+]
